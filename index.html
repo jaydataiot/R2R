@@ -55,12 +55,25 @@
     .creator-focus{margin-top:25px;padding:22px 24px;border-left:3px solid var(--gold);background:rgba(255,255,255,.035);border-radius:0 16px 16px 0;color:#c5d4e2}
     .creator-focus strong{color:white}
     .cta{padding:55px;border-radius:28px;background:linear-gradient(120deg,#0d3152,#0b4a59 55%,#0c3762);border:1px solid rgba(99,224,215,.2);display:flex;align-items:center;justify-content:space-between;gap:32px;box-shadow:var(--shadow)}.cta h2{font-family:"Libre Baskerville",serif;font-size:2.4rem}.cta p{color:#bad0df;max-width:650px}.cta .btn{white-space:nowrap}
+    .linkedin-feature{display:grid;grid-template-columns:1.35fr .65fr;gap:26px;align-items:stretch}
+    .linkedin-card,.subscriber-card{position:relative;overflow:hidden;border:1px solid rgba(62,200,255,.16);border-radius:26px;background:linear-gradient(145deg,rgba(12,42,73,.92),rgba(6,25,47,.96));box-shadow:var(--shadow)}
+    .linkedin-card{padding:38px 40px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+    .linkedin-card:after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-105px;top:-125px;background:radial-gradient(circle,rgba(10,102,194,.26),transparent 68%);pointer-events:none}
+    .linkedin-mark{width:76px;height:76px;border-radius:20px;background:#0a66c2;display:grid;place-items:center;color:#fff;font-size:42px;font-weight:800;line-height:1;box-shadow:0 15px 40px rgba(10,102,194,.3)}
+    .linkedin-card h3{font-family:"Libre Baskerville",serif;font-size:clamp(1.65rem,3vw,2.35rem);margin-bottom:10px}.linkedin-card p{margin:0 0 20px;color:#aec2d6;max-width:720px}
+    .linkedin-btn{background:#0a66c2;color:#fff;box-shadow:0 12px 30px rgba(10,102,194,.25)}.linkedin-btn:hover{background:#0b70d5}
+    .subscriber-card{padding:34px;display:flex;flex-direction:column;justify-content:center;text-align:center;min-height:260px}
+    .subscriber-label{font-size:.73rem;text-transform:uppercase;letter-spacing:.18em;font-weight:800;color:#8da8c1}
+    .subscriber-count{font-family:"Libre Baskerville",serif;font-size:clamp(3.2rem,7vw,5.4rem);line-height:1;margin:14px 0 7px;background:linear-gradient(90deg,var(--teal),var(--cyan),#7ba0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .subscriber-caption{font-size:.88rem;color:#b5c7d8}.subscriber-status{display:inline-flex;align-items:center;justify-content:center;gap:7px;margin-top:17px;color:#7892aa;font-size:.72rem}
+    .subscriber-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#5fd6a0;box-shadow:0 0 12px rgba(95,214,160,.7)}
+    .subscriber-note{font-size:.68rem;color:#667f97;margin-top:8px}
     footer{padding:38px 0 50px;border-top:1px solid var(--line);color:#8099b0;font-size:.86rem}.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{color:#d6e5f2;font-weight:800}
     dialog{width:min(1040px,94vw);height:min(820px,90vh);padding:0;border:1px solid rgba(255,255,255,.15);border-radius:20px;background:#071a31;color:white;box-shadow:0 30px 120px rgba(0,0,0,.55)}dialog::backdrop{background:rgba(2,9,18,.82);backdrop-filter:blur(6px)}.modal-head{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;border-bottom:1px solid var(--line);gap:15px}.modal-head strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.close{width:38px;height:38px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:white;border-radius:11px;cursor:pointer;font-size:1.25rem}.modal-frame{width:100%;height:calc(100% - 64px);border:0;background:white}
     .reveal{opacity:0;transform:translateY(18px);transition:.7s opacity,.7s transform}.reveal.in{opacity:1;transform:none}
-    @media(max-width:900px){.nav-links a:not(.nav-cta){display:none}.hero-grid,.latest,.about,.creator{grid-template-columns:1fr}.hero{min-height:auto}
+    @media(max-width:900px){.nav-links a:not(.nav-cta){display:none}.hero-grid,.latest,.about,.creator,.linkedin-feature{grid-template-columns:1fr}.hero{min-height:auto}
       .hero-card{max-width:650px}.floating-note{left:18px}.latest-copy{padding:36px}.latest-visual{min-height:420px}.latest-visual:after{background:linear-gradient(0deg,rgba(7,25,47,.9),transparent 48%)}.issue-grid,.principles{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.cta{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){.wrap{width:min(100% - 28px,1180px)}.hero{padding-top:45px}.hero h1{font-size:2.8rem}.logo-card{padding:12px;border-radius:20px}.floating-note{position:relative;left:auto;bottom:auto;margin-top:14px}.orbit{display:none}.section-head{align-items:flex-start;flex-direction:column}.latest-visual{min-height:320px}.latest h3{font-size:1.9rem}.issue-media{height:215px}.cta{padding:34px 26px}.cta h2{font-size:2rem}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1180px)}.linkedin-card{grid-template-columns:1fr;padding:28px 24px}.linkedin-mark{width:62px;height:62px;font-size:34px}.subscriber-card{min-height:220px;padding:28px 22px}.hero{padding-top:45px}.hero h1{font-size:2.8rem}.logo-card{padding:12px;border-radius:20px}.floating-note{position:relative;left:auto;bottom:auto;margin-top:14px}.orbit{display:none}.section-head{align-items:flex-start;flex-direction:column}.latest-visual{min-height:320px}.latest h3{font-size:1.9rem}.issue-media{height:215px}.cta{padding:34px 26px}.cta h2{font-size:2rem}}
   </style>
 </head>
 <body>
@@ -72,7 +85,7 @@
         <span>Research to Reality</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#latest">Latest</a><a href="#archive">Archive</a><a href="#about">About</a><a href="#creator">Creator</a><a href="#principles">Approach</a><a class="nav-cta" href="#archive">Read an issue</a>
+        <a href="#latest">Latest</a><a href="#archive">Archive</a><a href="#linkedin">LinkedIn</a><a href="#about">About</a><a href="#creator">Creator</a><a href="#principles">Approach</a><a class="nav-cta" href="#archive">Read an issue</a>
       </nav>
     </div>
   </header>
@@ -99,6 +112,32 @@
         <div class="stat"><b>AI</b><span>Artificial Intelligence</span></div><div class="stat"><b>ML</b><span>Machine Learning</span></div><div class="stat"><b>Data</b><span>Science & Analytics</span></div><div class="stat"><b>Impact</b><span>Business & Industry</span></div>
       </div>
     </div>
+
+    <section id="linkedin">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="kicker">Read &amp; subscribe on LinkedIn</div><h2>Follow Research to Reality where the conversation continues.</h2></div>
+          <p>The official LinkedIn newsletter is the best place to subscribe, receive new-issue notifications, and join the professional discussion around each release.</p>
+        </div>
+        <div class="linkedin-feature">
+          <article class="linkedin-card reveal">
+            <div class="linkedin-mark" aria-hidden="true">in</div>
+            <div>
+              <h3>Research to Reality on LinkedIn</h3>
+              <p>Read published newsletter editions directly on LinkedIn and subscribe to receive future issues in your LinkedIn feed and notifications.</p>
+              <a class="btn linkedin-btn" href="https://www.linkedin.com/newsletters/research-to-reality-7484730725607526400/" target="_blank" rel="noopener noreferrer">Open the LinkedIn newsletter ↗</a>
+            </div>
+          </article>
+          <aside class="subscriber-card reveal" aria-live="polite">
+            <div class="subscriber-label">Newsletter community</div>
+            <div class="subscriber-count" id="subscriberCount">176</div>
+            <div class="subscriber-caption">LinkedIn subscribers</div>
+            <div class="subscriber-status" id="subscriberStatus">Current count</div>
+            <div class="subscriber-note" id="subscriberNote">Automatically refreshes when a subscriber-count endpoint is available.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
 
     <section id="latest">
       <div class="wrap">
@@ -167,6 +206,33 @@
     document.querySelector('.close').addEventListener('click',()=>reader.close());
     reader.addEventListener('click',e=>{if(e.target===reader)reader.close()});
     reader.addEventListener('close',()=>frame.src='');
+    // Subscriber count: LinkedIn does not expose a browser-safe public subscriber-count API.
+    // This page therefore polls a same-origin endpoint when one is available and falls back to the last confirmed count.
+    const subscriberCount=document.getElementById('subscriberCount');
+    const subscriberStatus=document.getElementById('subscriberStatus');
+    const subscriberNote=document.getElementById('subscriberNote');
+    const SUBSCRIBER_ENDPOINT='/api/linkedin-subscribers';
+    const FALLBACK_SUBSCRIBERS=176;
+    async function refreshSubscriberCount(){
+      if(!subscriberCount)return;
+      try{
+        const res=await fetch(SUBSCRIBER_ENDPOINT,{headers:{'Accept':'application/json'},cache:'no-store'});
+        if(!res.ok)throw new Error('Subscriber endpoint unavailable');
+        const data=await res.json();
+        const value=Number(data.subscribers ?? data.count);
+        if(!Number.isFinite(value)||value<0)throw new Error('Invalid subscriber count');
+        subscriberCount.textContent=Math.round(value).toLocaleString();
+        subscriberStatus.textContent='Live count';
+        subscriberNote.textContent=data.updatedAt ? `Updated ${new Date(data.updatedAt).toLocaleString()}` : 'Automatically refreshed from the site subscriber endpoint.';
+      }catch(err){
+        subscriberCount.textContent=FALLBACK_SUBSCRIBERS.toLocaleString();
+        subscriberStatus.textContent='Last confirmed count';
+        subscriberNote.textContent='Showing the last confirmed count until the site endpoint is connected.';
+      }
+    }
+    refreshSubscriberCount();
+    setInterval(refreshSubscriberCount,30*60*1000);
+
     const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
     document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   </script>
